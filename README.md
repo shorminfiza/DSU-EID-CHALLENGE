@@ -5,6 +5,12 @@
 <p>This project was <strong>shortlisted</strong> in the competition and showcases creativity, Java Swing GUI design, and basic game logic through an Eid-themed challenge.</p>
 
 <hr>
+<h2>🎥 Demo Video</h2>
+<p>
+A short demo video of the application in action is available here:<br>
+<a href="https://youtu.be/1KrVTthyLw0?si=-Pjt_5jxEAhG0O1X" target="_blank">▶ Watch Demo Video</a>
+</p>
+
 
 <h2>🎯 Challenge Background</h2>
 
