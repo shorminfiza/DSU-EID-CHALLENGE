@@ -132,4 +132,4 @@ For organizing the Eid Selami Java Challenge and inspiring students to explore J
 <h2>🌙 Eid Mubarak!</h2>
 <p>Thank you for checking out this project. May this Eid bring joy, learning, and growth to everyone! ✨</p>
 
-<p><em>Developed as part of the EWU Eid Selami Java Challenge.</em></p>
+<p><em>Developed as part of the EWU Eid Selami Java Challenge (March 2025)</em></p>
